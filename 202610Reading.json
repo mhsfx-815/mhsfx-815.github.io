@@ -1,0 +1,58 @@
+{
+  "title": "10月份8:15彌撒安排（甲年）",
+  "month": "2026-10",
+  "schedule": [
+    {
+      "date": "10月4日",
+      "occasion": "常年期第廿七主日",
+      "priest": "鍾神父",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": "79首 普天地頌揚上主",
+        "offertory": "87首 請接受我們的禮品",
+        "communion": "101首 分享同一聖體",
+        "recessional": "246首 玉潔冰清"
+      }
+    },
+    {
+      "date": "10月11日",
+      "occasion": "常年期第廿八主日",
+      "priest": "羅神父",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": "74首 天國眾子民",
+        "offertory": "83首 上主萬有的天主（二）",
+        "communion": "97首 上主是牧者",
+        "recessional": "242首 極溫良的母親"
+      }
+    },
+    {
+      "date": "10月18日",
+      "occasion": "常年期第廿九主日（傳教節）",
+      "priest": "鍾神父",
+      "reader": "劉婉冰",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": "114首 爾眾萬邦",
+        "offertory": "82首 奉獻身心",
+        "communion": "91首 我領主的體血時",
+        "recessional": "272首 傳揚福音"
+      }
+    },
+    {
+      "date": "10月25日",
+      "occasion": "常年期第三十主日",
+      "priest": "羅神父",
+      "reader": "陳秀好",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": "79首 普天地頌揚上主",
+        "offertory": "85首 全能顯赫造物主",
+        "communion": "274首 我給你們一條新誡命",
+        "recessional": "237首 法地瑪聖母"
+      }
+    }
+  ]
+}
