@@ -1,0 +1,80 @@
+{
+  "title": "11月份8:15彌撒安排（甲年）",
+  "month": "2026-11",
+  "schedule": [
+    {
+      "date": "11月1日",
+      "occasion": "常年期第三十一主日（諸聖節）",
+      "priest": "鍾神父",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": "106首 讚頌天主",
+        "offertory": "84首 敬獻給你",
+        "communion": "282首 奇妙救恩",
+        "recessional": "107首 眾心的太陽"
+      }
+    },
+    {
+      "date": "11月2日",
+      "occasion": "追思已亡信眾（平日彌撒）",
+      "priest": "",
+      "reader": "陳秀好",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {}
+    },
+    {
+      "date": "11月8日",
+      "occasion": "常年期第三十二主日",
+      "priest": "羅神父",
+      "reader": "鄭光普",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": "78首 我們同聚共樂歡然",
+        "offertory": "86首 仁慈的聖父",
+        "communion": "103首 耶穌當我一想念你",
+        "recessional": "105首 請你們稱謝上主"
+      }
+    },
+    {
+      "date": "11月15日",
+      "occasion": "常年期第三十三主日",
+      "priest": "鍾神父",
+      "reader": "周詠恒",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": "290首 天主的子女",
+        "offertory": "88首 至尊無對的天主",
+        "communion": "163首 長留聖體中",
+        "recessional": "289首 與基督同行"
+      }
+    },
+    {
+      "date": "11月22日",
+      "occasion": "耶穌基督普世君王節",
+      "priest": "羅神父",
+      "reader": "周美玲",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": "267首 司祭百姓",
+        "offertory": "90首 仁慈的聖父",
+        "communion": "97首 上主是牧者",
+        "recessional": "170首 西雍讚揚救主"
+      }
+    },
+    {
+      "date": "11月29日",
+      "occasion": "將臨期第一主日",
+      "priest": "鍾神父",
+      "reader": "劉海豪",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": "176首 來啊，至聖默西亞",
+        "offertory": "84首 敬獻給你",
+        "communion": "96首 天上神聖食糧",
+        "recessional": "177首 人類救主請速降臨"
+      }
+    }
+  ],
+ 
+}
