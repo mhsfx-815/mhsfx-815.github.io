@@ -11,7 +11,7 @@
       "liturgicalYear": "甲",
       "priest": "羅神父",
       "priestSource": "legacy",
-      "reader": "周詠恆",
+      "reader": "周詠恒",
       "prayer_reporter": "劉婉冰",
       "hymns": {
         "entrance": {
@@ -128,7 +128,7 @@
       "priest": "羅神父",
       "priestSource": "legacy",
       "reader": "鍾麗娟",
-      "prayer_reporter": "周詠恆",
+      "prayer_reporter": "周詠恒",
       "hymns": {
         "entrance": {
           "no": 187,
@@ -186,7 +186,7 @@
       "priest": "鍾神父",
       "priestSource": "legacy",
       "reader": "鍾麗娟",
-      "prayer_reporter": "周詠恆（司儀）",
+      "prayer_reporter": "周詠恒（司儀）",
       "hymns": null
     }
   ]
