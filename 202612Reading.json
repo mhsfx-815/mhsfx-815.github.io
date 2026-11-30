@@ -1,0 +1,84 @@
+{
+  "title": "12月份8:15彌撒安排（乙年）",
+  "month": "2026-12",
+  "schedule": [
+    {
+      "date": "12月6日",
+      "occasion": "將臨期第二主日（乙年）",
+      "priest": "羅神父",
+      "reader": "鄭光普",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    },
+    {
+      "date": "12月8日（二）8:15",
+      "occasion": "聖母無原罪節",
+      "priest": "羅神父",
+      "reader": "周詠恒",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    },
+    {
+      "date": "12月13日",
+      "occasion": "將臨期第三主日（乙年）",
+      "priest": "鍾神父",
+      "reader": "陳秀好",
+      "prayer_reporter": "劉海豪",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    },
+    {
+      "date": "12月20日",
+      "occasion": "將臨期第四主日（乙年）",
+      "priest": "羅神父",
+      "reader": "廖芷珊",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    },
+    {
+      "date": "12月25日（五）",
+      "occasion": "耶穌聖誕",
+      "priest": "羅神父",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    },
+    {
+      "date": "12月27日",
+      "occasion": "聖家節（乙年）",
+      "priest": "鍾神父",
+      "reader": "劉海豪",
+      "prayer_reporter": "陳秀好",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    }
+  ]
+}

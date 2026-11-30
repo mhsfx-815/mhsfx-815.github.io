@@ -1,5 +1,5 @@
 {
-  "title": "11月份8:15彌撒安排（甲年）",
+  "title": "11月份8:15彌撒安排",
   "month": "2026-11",
   "schedule": [
     {
@@ -18,10 +18,15 @@
     {
       "date": "11月2日",
       "occasion": "追思已亡信眾（平日彌撒）",
-      "priest": "",
+      "priest": "羅神父",
       "reader": "陳秀好",
       "prayer_reporter": "劉婉冰",
-      "hymns": {}
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
     },
     {
       "date": "11月8日",
@@ -34,6 +39,19 @@
         "offertory": "86首 仁慈的聖父",
         "communion": "103首 耶穌當我一想念你",
         "recessional": "105首 請你們稱謝上主"
+      }
+    },
+    {
+      "date": "11月13日（五）20:00",
+      "occasion": "追思彌撒",
+      "priest": "",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
       }
     },
     {
@@ -52,7 +70,7 @@
     {
       "date": "11月22日",
       "occasion": "耶穌基督普世君王節",
-      "priest": "羅神父",
+      "priest": "白神父",
       "reader": "周美玲",
       "prayer_reporter": "劉婉冰",
       "hymns": {
@@ -63,8 +81,21 @@
       }
     },
     {
+      "date": "11月27日（五）20:00",
+      "occasion": "追思彌撒",
+      "priest": "",
+      "reader": "鄭光普",
+      "prayer_reporter": "",
+      "hymns": {
+        "entrance": "",
+        "offertory": "",
+        "communion": "",
+        "recessional": ""
+      }
+    },
+    {
       "date": "11月29日",
-      "occasion": "將臨期第一主日",
+      "occasion": "將臨期第一主日（乙年）",
       "priest": "鍾神父",
       "reader": "劉海豪",
       "prayer_reporter": "鄭光普",
@@ -76,5 +107,4 @@
       }
     }
   ]
- 
 }
