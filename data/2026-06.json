@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-06",
+  "title": "6月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-06-07",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "基督聖體聖血節",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "陳秀好",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": {
+          "no": 92,
+          "title": "我主耶穌天地君王"
+        },
+        "offertory": {
+          "no": 82,
+          "title": "奉獻身心"
+        },
+        "communion": {
+          "no": 153,
+          "title": "基督的靈魂"
+        },
+        "recessional": {
+          "no": 105,
+          "title": "請你們稱謝上主"
+        }
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十一主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主，萬有的天主（二）"
+        },
+        "communion": {
+          "no": 97,
+          "title": "上主是牧者"
+        },
+        "recessional": {
+          "no": 107,
+          "title": "眾心的太陽"
+        }
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十二主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 73,
+          "title": "奔赴主前"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 96,
+          "title": "天上神聖食糧"
+        },
+        "recessional": {
+          "no": 109,
+          "title": "天主我們讚美你"
+        }
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十三主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 78,
+          "title": "我們同樂共聚歡然"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 270,
+          "title": "方濟各的祈禱"
+        },
+        "recessional": {
+          "no": 105,
+          "title": "請你們稱謝上主"
+        }
+      }
+    }
+  ]
+}

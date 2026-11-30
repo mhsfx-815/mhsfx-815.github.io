@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-07",
+  "title": "7月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2025-07-06",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十四主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 259,
+          "title": "上主庭院"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 96,
+          "title": "天上神聖食糧"
+        },
+        "recessional": {
+          "no": 107,
+          "title": "眾心的太陽"
+        }
+      }
+    },
+    {
+      "date": "2025-07-13",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十五主日",
+      "liturgicalYear": null,
+      "priest": "李神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 114,
+          "title": "爾眾萬邦"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 273,
+          "title": "何處有仁"
+        },
+        "recessional": {
+          "no": 104,
+          "title": "大地高天同讚上主"
+        }
+      }
+    },
+    {
+      "date": "2025-07-20",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十六主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 74,
+          "title": "天國眾子民"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 275,
+          "title": "真福八端"
+        },
+        "recessional": {
+          "no": 279,
+          "title": "播種仁愛"
+        }
+      }
+    },
+    {
+      "date": "2025-07-27",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十七主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "周詠恆",
+      "hymns": {
+        "entrance": {
+          "no": 78,
+          "title": "我們同聚共樂歡然"
+        },
+        "offertory": {
+          "no": 90,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 119,
+          "title": "義人向上主歡呼"
+        },
+        "recessional": {
+          "no": 110,
+          "title": "我們全心感謝天主"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-08",
+  "title": "8月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-08-02",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十八主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "陳秀好",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": {
+          "no": 73,
+          "title": "奔赴主前"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 97,
+          "title": "上主是牧者"
+        },
+        "recessional": {
+          "no": 269,
+          "title": "真光照著我"
+        }
+      }
+    },
+    {
+      "date": "2026-08-09",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十九主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 130,
+          "title": "萬民呵"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主，萬有天主（一）"
+        },
+        "communion": {
+          "no": 94,
+          "title": "弟兄們，齊奉聖言"
+        },
+        "recessional": {
+          "no": 107,
+          "title": "眾心的太陽"
+        }
+      }
+    },
+    {
+      "date": "2026-08-16",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第二十主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "周詠恒",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 96,
+          "title": "天上神聖食糧"
+        },
+        "recessional": {
+          "no": 110,
+          "title": "我們全心感謝天主"
+        }
+      }
+    },
+    {
+      "date": "2026-08-23",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第二十一主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 130,
+          "title": "萬民呵"
+        },
+        "offertory": {
+          "no": 86,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 115,
+          "title": "我是主的羊"
+        },
+        "recessional": {
+          "no": 279,
+          "title": "播種仁愛"
+        }
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿二主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "陳秀好",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 269,
+          "title": "真光照着我"
+        }
+      }
+    }
+  ]
+}

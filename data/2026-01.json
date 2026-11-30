@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-01",
+  "title": "1月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-01-01",
+      "time": "08:15",
+      "kind": "feast",
+      "occasion": "瑪利亞天主之母節",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周詠恒",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 191,
+          "title": "齊來欽崇"
+        },
+        "offertory": {
+          "no": 86,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 101,
+          "title": "分享同一聖體"
+        },
+        "recessional": {
+          "no": 244,
+          "title": "瑪利亞天主之母"
+        }
+      }
+    },
+    {
+      "date": "2026-01-04",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "主顯節",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 194,
+          "title": "我們三王"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主，萬有天主（一）"
+        },
+        "communion": {
+          "no": 94,
+          "title": "弟兄們，齊奉聖言"
+        },
+        "recessional": {
+          "no": 181,
+          "title": "同聲歌唱齊歡呼"
+        }
+      }
+    },
+    {
+      "date": "2026-01-11",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "耶穌受洗節",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": {
+          "no": 74,
+          "title": "天國眾子民"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 102,
+          "title": "耶穌基督是生命源"
+        },
+        "recessional": {
+          "no": 110,
+          "title": "我們全心感謝天主"
+        }
+      }
+    },
+    {
+      "date": "2026-01-18",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第二主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 114,
+          "title": "爾眾萬邦"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 271,
+          "title": "有一新戒命"
+        },
+        "recessional": {
+          "no": 111,
+          "title": "在基督的愛內"
+        }
+      }
+    },
+    {
+      "date": "2026-01-25",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第三主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周美玲",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 73,
+          "title": "奔赴主前"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主，萬有的天主（二）"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 108,
+          "title": "亞肋路亞，讚美天主"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+name: monthly reminder
+
+on:
+  schedule:
+    # 09:00 Hong Kong time (01:00 UTC) on the 20th of each month.
+    - cron: "0 1 20 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - id: check
+        continue-on-error: true
+        run: node tools/remind.js
+
+      - name: Open or update the reminder issue
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          title="彌撒安排待補：$(date -u +%Y-%m)"
+          if gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number' | grep -q .; then
+            echo "Issue already open, leaving it alone."
+            exit 0
+          fi
+          gh issue create --title "$title" --body-file reminder-body.txt

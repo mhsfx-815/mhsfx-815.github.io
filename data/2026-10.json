@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-10",
+  "title": "10月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-10-04",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿七主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 101,
+          "title": "分享同一聖體"
+        },
+        "recessional": {
+          "no": 246,
+          "title": "玉潔冰清"
+        }
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿八主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 74,
+          "title": "天國眾子民"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主萬有的天主（二）"
+        },
+        "communion": {
+          "no": 97,
+          "title": "上主是牧者"
+        },
+        "recessional": {
+          "no": 242,
+          "title": "極溫良的母親"
+        }
+      }
+    },
+    {
+      "date": "2026-10-18",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿九主日（傳教節）",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 114,
+          "title": "爾眾萬邦"
+        },
+        "offertory": {
+          "no": 82,
+          "title": "奉獻身心"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 272,
+          "title": "傳揚福音"
+        }
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第三十主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "陳秀好",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 274,
+          "title": "我給你們一條新誡命"
+        },
+        "recessional": {
+          "no": 237,
+          "title": "法地瑪聖母"
+        }
+      }
+    }
+  ]
+}

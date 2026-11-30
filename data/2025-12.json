@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-12",
+  "title": "12月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2025-12-07",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "將臨期第二主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周詠恆",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 114,
+          "title": "爾眾萬邦"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 97,
+          "title": "上主是牧者"
+        },
+        "recessional": {
+          "no": 177,
+          "title": "人類救主請速降臨"
+        }
+      }
+    },
+    {
+      "date": "2025-12-08",
+      "time": "08:15",
+      "kind": "feast",
+      "occasion": "聖母無原罪瞻禮（8:15 特別彌撒）",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 243,
+          "title": "無原罪讚"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主，萬有天主（一）"
+        },
+        "communion": {
+          "no": 96,
+          "title": "天上神聖食糧"
+        },
+        "recessional": {
+          "no": 240,
+          "title": "吁！瑪利亞"
+        }
+      }
+    },
+    {
+      "date": "2025-12-14",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "將臨期第三主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": {
+          "no": 123,
+          "title": "萬民，請讚美上主"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主，萬有天主（二）"
+        },
+        "communion": {
+          "no": 94,
+          "title": "弟兄們，齊奉聖言"
+        },
+        "recessional": {
+          "no": 176,
+          "title": "來啊！至聖默西亞"
+        }
+      }
+    },
+    {
+      "date": "2025-12-21",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "將臨期第四主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周美玲",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 101,
+          "title": "分享同一聖體"
+        },
+        "recessional": {
+          "no": 178,
+          "title": "醒吧，醒吧"
+        }
+      }
+    },
+    {
+      "date": "2025-12-25",
+      "time": "08:15",
+      "kind": "feast",
+      "occasion": "聖誕節（彌撒）",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "周詠恆",
+      "hymns": {
+        "entrance": {
+          "no": 187,
+          "title": "新生王"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 185,
+          "title": "無數天使空際臨"
+        },
+        "recessional": {
+          "no": 190,
+          "title": "普世歡騰"
+        }
+      }
+    },
+    {
+      "date": "2025-12-28",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "聖家節",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 267,
+          "title": "司祭百姓"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 293,
+          "title": "聖家歌"
+        }
+      }
+    },
+    {
+      "date": "2025-12-31",
+      "time": "15:00",
+      "kind": "yearEnd",
+      "occasion": "謝主禮（彌撒）",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "周詠恆（司儀）",
+      "hymns": null
+    }
+  ]
+}

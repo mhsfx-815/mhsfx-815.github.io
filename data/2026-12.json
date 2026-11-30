@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-12",
+  "title": "12月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-12-06",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "將臨期第二主日",
+      "liturgicalYear": "乙",
+      "priest": "羅神父",
+      "priestSource": "rotation",
+      "reader": "鄭光普",
+      "prayer_reporter": "劉婉冰",
+      "hymns": null
+    },
+    {
+      "date": "2026-12-08",
+      "time": "08:15",
+      "kind": "feast",
+      "occasion": "聖母無原罪節",
+      "liturgicalYear": "乙",
+      "priest": "羅神父",
+      "priestSource": "rotation",
+      "reader": "周詠恒",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": null
+    },
+    {
+      "date": "2026-12-13",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "將臨期第三主日",
+      "liturgicalYear": "乙",
+      "priest": "鍾神父",
+      "priestSource": "rotation",
+      "reader": "陳秀好",
+      "prayer_reporter": "劉海豪",
+      "hymns": null
+    },
+    {
+      "date": "2026-12-20",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "將臨期第四主日",
+      "liturgicalYear": "乙",
+      "priest": "羅神父",
+      "priestSource": "rotation",
+      "reader": "廖芷珊",
+      "prayer_reporter": "周美玲",
+      "hymns": null
+    },
+    {
+      "date": "2026-12-25",
+      "time": "08:15",
+      "kind": "feast",
+      "occasion": "耶穌聖誕",
+      "liturgicalYear": "乙",
+      "priest": "羅神父",
+      "priestSource": "rotation",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "廖芷珊",
+      "hymns": null
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "聖家節",
+      "liturgicalYear": "乙",
+      "priest": "鍾神父",
+      "priestSource": "rotation",
+      "reader": "劉海豪",
+      "prayer_reporter": "陳秀好",
+      "hymns": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "mhsfx-815-mass-schedule",
+  "version": "2.0.0",
+  "private": true,
+  "description": "堂區彌撒安排表 — 靜態網站 + 資料驗證工具",
+  "scripts": {
+    "test": "node tools/test.js",
+    "check": "node tools/validate.js",
+    "verify": "node tools/test.js && node tools/validate.js",
+    "remind": "node tools/remind.js",
+    "serve": "node tools/serve.js"
+  }
+}

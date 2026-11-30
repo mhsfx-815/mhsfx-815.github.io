@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-03",
+  "title": "3月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-03-01",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "四旬期第二主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "周美玲",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 209,
+          "title": "回歸父家"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主，萬有天主（一）"
+        },
+        "communion": {
+          "no": 206,
+          "title": "誰與我一同悲傷"
+        },
+        "recessional": {
+          "no": 198,
+          "title": "黑夜之中放光明"
+        },
+        "gospel_acclamation": {
+          "no": 59,
+          "title": null
+        }
+      }
+    },
+    {
+      "date": "2026-03-08",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "四旬期第三主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 74,
+          "title": "天國眾子民"
+        },
+        "offertory": {
+          "no": 82,
+          "title": "奉獻身心"
+        },
+        "communion": {
+          "no": 102,
+          "title": "耶穌基督是生命源"
+        },
+        "recessional": {
+          "no": 202,
+          "title": "耶路撒冷，讚美上主"
+        },
+        "gospel_acclamation": {
+          "no": 59,
+          "title": null
+        }
+      }
+    },
+    {
+      "date": "2026-03-15",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "四旬期第四主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周詠恆",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主，萬有的天主（二）"
+        },
+        "communion": {
+          "no": 97,
+          "title": "上主是牧者"
+        },
+        "recessional": {
+          "no": 282,
+          "title": "奇妙救恩"
+        },
+        "gospel_acclamation": {
+          "no": 59,
+          "title": null
+        }
+      }
+    },
+    {
+      "date": "2026-03-22",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "四旬期第五主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 200,
+          "title": "仁愛救世天主"
+        },
+        "recessional": {
+          "no": 207,
+          "title": "耶穌救世無窮愛"
+        },
+        "gospel_acclamation": {
+          "no": 59,
+          "title": null
+        }
+      }
+    },
+    {
+      "date": "2026-03-29",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "聖枝主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊（司儀）",
+      "prayer_reporter": "周美玲（讀經一），周詠恒（讀經二），劉海豪（福音）",
+      "hymns": {
+        "entrance": {
+          "no": 204,
+          "title": "耶穌基督品位尊"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 101,
+          "title": "分享同一聖體"
+        },
+        "recessional": {
+          "no": 170,
+          "title": "西雍讚揚救主"
+        },
+        "gospel_acclamation": {
+          "no": 59,
+          "title": null
+        }
+      }
+    }
+  ]
+}

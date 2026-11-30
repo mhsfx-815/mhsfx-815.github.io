@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-07",
+  "title": "7月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-07-05",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十四主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周詠恒",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 86,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 101,
+          "title": "分享同一聖體"
+        },
+        "recessional": {
+          "no": 269,
+          "title": "真光照着我"
+        }
+      }
+    },
+    {
+      "date": "2026-07-12",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十五主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 90,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 122,
+          "title": "主慈頌"
+        },
+        "recessional": {
+          "no": 264,
+          "title": "教友宗徒"
+        }
+      }
+    },
+    {
+      "date": "2026-07-19",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十六主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "陳秀好",
+      "hymns": {
+        "entrance": {
+          "no": 73,
+          "title": "奔赴主前"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 149,
+          "title": "我主可愛耶穌"
+        },
+        "recessional": {
+          "no": 279,
+          "title": "播種仁愛"
+        }
+      }
+    },
+    {
+      "date": "2026-07-26",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十七主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "劉海豪",
+      "hymns": {
+        "entrance": {
+          "no": 123,
+          "title": "萬民，請讚美上主"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 272,
+          "title": "傳揚福音"
+        }
+      }
+    }
+  ]
+}

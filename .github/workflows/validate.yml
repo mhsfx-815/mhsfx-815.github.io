@@ -1,0 +1,23 @@
+name: validate
+
+on:
+  push:
+    paths:
+      - "data/**"
+      - "assets/**"
+      - "tools/**"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Unit tests
+        run: node tools/test.js
+      - name: Schema validation
+        run: node tools/validate.js

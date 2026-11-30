@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-05",
+  "title": "5月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-05-03",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "復活期第五主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周詠恒",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 78,
+          "title": "我們同聚共樂歡然"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 94,
+          "title": "弟兄們，齊奉聖言"
+        },
+        "recessional": {
+          "no": 218,
+          "title": "復活節堪歡詠"
+        }
+      }
+    },
+    {
+      "date": "2026-05-10",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "復活期第六主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 90,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 163,
+          "title": "長留聖體中"
+        },
+        "recessional": {
+          "no": 242,
+          "title": "極溫良的母親"
+        }
+      }
+    },
+    {
+      "date": "2026-05-17",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "耶穌升天節／社會傳播日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周美玲",
+      "prayer_reporter": "劉海豪",
+      "hymns": {
+        "entrance": {
+          "no": 226,
+          "title": "耶穌升天歌"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 102,
+          "title": "耶穌基督是生命源"
+        },
+        "recessional": {
+          "no": 272,
+          "title": "傳揚福音"
+        }
+      }
+    },
+    {
+      "date": "2026-05-24",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "五旬節",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "周詠恒",
+      "hymns": {
+        "entrance": {
+          "no": 114,
+          "title": "爾眾萬邦"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 232,
+          "title": "天主聖神"
+        },
+        "recessional": {
+          "no": 106,
+          "title": "讚頌天主"
+        }
+      }
+    },
+    {
+      "date": "2026-05-31",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "天主聖三",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "陳秀好",
+      "hymns": {
+        "entrance": {
+          "no": 123,
+          "title": "萬民，請讚美上主（歌詞第1和5節）"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 121,
+          "title": "主父慈恩應讚頌"
+        },
+        "recessional": {
+          "no": 106,
+          "title": "讚頌天主"
+        }
+      }
+    }
+  ]
+}

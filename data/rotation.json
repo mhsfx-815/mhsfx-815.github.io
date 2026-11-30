@@ -1,0 +1,7 @@
+{
+  "sequence": ["鍾神父", "羅神父"],
+  "anchorDate": "2026-11-01",
+  "anchorIndex": 0,
+  "appliesTo": ["sunday", "feast"],
+  "never": ["funeral", "yearEnd"]
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-09",
+  "title": "9月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2025-09-07",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿三主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周詠恆",
+      "hymns": {
+        "entrance": {
+          "no": 114,
+          "title": "爾眾萬邦"
+        },
+        "offertory": {
+          "no": 86,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 232,
+          "title": "天主聖神"
+        },
+        "recessional": {
+          "no": 104,
+          "title": "大地高天同讚上主"
+        }
+      }
+    },
+    {
+      "date": "2025-09-14",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿四主日（光榮十字聖架）",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 207,
+          "title": "耶穌救世無窮愛"
+        },
+        "recessional": {
+          "no": 107,
+          "title": "眾心的太陽"
+        }
+      }
+    },
+    {
+      "date": "2025-09-21",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿五主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 78,
+          "title": "我們同聚共樂歡然"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主萬有的天主（二）"
+        },
+        "communion": {
+          "no": 97,
+          "title": "上主是牧者"
+        },
+        "recessional": {
+          "no": 279,
+          "title": "播種仁愛"
+        }
+      }
+    },
+    {
+      "date": "2025-09-28",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第廿六主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周詠恆",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 98,
+          "title": "我們萬分不配"
+        },
+        "recessional": {
+          "no": 105,
+          "title": "請你們稱讚上主"
+        }
+      }
+    }
+  ]
+}

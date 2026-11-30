@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-06",
+  "title": "6月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2025-06-01",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "耶穌升天及社會傳播節",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 226,
+          "title": "耶穌升天歌"
+        },
+        "offertory": {
+          "no": 86,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 274,
+          "title": "我給你們一條新誡命"
+        },
+        "recessional": {
+          "no": 272,
+          "title": "傳揚福音"
+        }
+      }
+    },
+    {
+      "date": "2025-06-08",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "五旬節/聖神降臨",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 229,
+          "title": "伏求聖神"
+        },
+        "recessional": {
+          "no": 289,
+          "title": "與基督同行"
+        }
+      }
+    },
+    {
+      "date": "2025-06-15",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "天主聖三節",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "周詠恆",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 123,
+          "title": "萬民請讚美上主（1,5節歌詞）"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主，萬有天主（一）"
+        },
+        "communion": {
+          "no": 135,
+          "title": "我的天主，我的王"
+        },
+        "recessional": {
+          "no": 108,
+          "title": "亞肋路亞，讚美天主"
+        }
+      }
+    },
+    {
+      "date": "2025-06-22",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "基督聖體聖血節",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 79,
+          "title": "普天地頌揚上主"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 99,
+          "title": "耶穌聖體我堅信你"
+        },
+        "recessional": {
+          "no": 110,
+          "title": "我們全心感謝天主"
+        }
+      }
+    },
+    {
+      "date": "2025-06-29",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "聖伯多祿,保祿-宗徒",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 98,
+          "title": "我們萬分不配"
+        },
+        "recessional": {
+          "no": 111,
+          "title": "在基督的愛內"
+        }
+      }
+    }
+  ]
+}

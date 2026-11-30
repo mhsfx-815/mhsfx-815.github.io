@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-02",
+  "title": "2月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2026-02-01",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第四主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 74,
+          "title": "天國眾子民"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 289,
+          "title": "與基督同行"
+        }
+      }
+    },
+    {
+      "date": "2026-02-08",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第五主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "鄭光普",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 270,
+          "title": "方濟各的祈禱"
+        },
+        "recessional": {
+          "no": 269,
+          "title": "真光照著我"
+        }
+      }
+    },
+    {
+      "date": "2026-02-15",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第六主日",
+      "liturgicalYear": "甲",
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "劉海豪",
+      "hymns": {
+        "entrance": {
+          "no": 78,
+          "title": "我們同聚共樂歡然"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 274,
+          "title": "我給你們一條新誡命"
+        },
+        "recessional": {
+          "no": 111,
+          "title": "在基督的愛內"
+        }
+      }
+    },
+    {
+      "date": "2026-02-17",
+      "time": "08:15",
+      "kind": "feast",
+      "occasion": "年初一",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "鍾麗娟",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": null,
+          "title": "待定"
+        },
+        "offertory": {
+          "no": null,
+          "title": "待定"
+        },
+        "communion": {
+          "no": null,
+          "title": "待定"
+        },
+        "recessional": {
+          "no": null,
+          "title": "待定"
+        }
+      }
+    },
+    {
+      "date": "2026-02-22",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "四旬期第一主日",
+      "liturgicalYear": "甲",
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "周詠恆",
+      "hymns": {
+        "entrance": {
+          "no": 207,
+          "title": "耶穌救世無窮愛"
+        },
+        "offertory": {
+          "no": 86,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 98,
+          "title": "我們萬分不配"
+        },
+        "recessional": {
+          "no": 210,
+          "title": "四旬期歌"
+        }
+      }
+    }
+  ]
+}

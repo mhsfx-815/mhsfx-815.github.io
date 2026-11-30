@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-08",
+  "title": "8月份8:15彌撒安排",
+  "entries": [
+    {
+      "date": "2025-08-03",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十八主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "劉婉冰",
+      "prayer_reporter": "廖芷珊",
+      "hymns": {
+        "entrance": {
+          "no": 72,
+          "title": "我們來到上主的聖殿"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主，萬有天主（一）"
+        },
+        "communion": {
+          "no": 149,
+          "title": "我主可愛耶穌"
+        },
+        "recessional": {
+          "no": 105,
+          "title": "請你們稱謝上主"
+        }
+      }
+    },
+    {
+      "date": "2025-08-10",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第十九主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "周詠恆",
+      "prayer_reporter": "鍾麗娟",
+      "hymns": {
+        "entrance": {
+          "no": 73,
+          "title": "奔赴主前"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 119,
+          "title": "義人向上主歡呼"
+        },
+        "recessional": {
+          "no": 121,
+          "title": "天父慈恩應讚頌"
+        }
+      }
+    },
+    {
+      "date": "2025-08-17",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第二十主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "周美玲",
+      "prayer_reporter": "劉婉冰",
+      "hymns": {
+        "entrance": {
+          "no": 74,
+          "title": "天國眾子民"
+        },
+        "offertory": {
+          "no": 90,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 96,
+          "title": "天上神聖食糧"
+        },
+        "recessional": {
+          "no": 109,
+          "title": "天主我們讚美你"
+        }
+      }
+    },
+    {
+      "date": "2025-08-24",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第二十一主日",
+      "liturgicalYear": null,
+      "priest": "鍾神父",
+      "priestSource": "legacy",
+      "reader": "劉海豪",
+      "prayer_reporter": "周美玲",
+      "hymns": {
+        "entrance": {
+          "no": 123,
+          "title": "萬民請讚美上主"
+        },
+        "offertory": {
+          "no": 83,
+          "title": "上主，萬有的天主（二）"
+        },
+        "communion": {
+          "no": 98,
+          "title": "我們萬分不配"
+        },
+        "recessional": {
+          "no": 269,
+          "title": "真光照著我"
+        }
+      }
+    },
+    {
+      "date": "2025-08-31",
+      "time": "08:15",
+      "kind": "sunday",
+      "occasion": "常年期第二十二主日",
+      "liturgicalYear": null,
+      "priest": "羅神父",
+      "priestSource": "legacy",
+      "reader": "廖芷珊",
+      "prayer_reporter": "鄭光普",
+      "hymns": {
+        "entrance": {
+          "no": 76,
+          "title": "歡欣常樂於上主"
+        },
+        "offertory": {
+          "no": 85,
+          "title": "全能顯赫造物主"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 110,
+          "title": "我們全心感謝天主"
+        }
+      }
+    }
+  ]
+}
