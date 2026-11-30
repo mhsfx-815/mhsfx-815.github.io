@@ -17,6 +17,7 @@
   ];
 
   const view = document.body.dataset.view || 'cards';
+  const VISIBLE_MONTHS = 3;
   const scheduleEl = document.getElementById('schedule');
   const selectEl = document.getElementById('month-select');
   const titleEl = document.getElementById('page-title');
@@ -95,12 +96,23 @@
     return upcoming || months[months.length - 1];
   }
 
-  function fillMonthSelect(months) {
-    selectEl.innerHTML = months
-      .map(m => {
-        const [year, mon] = m.split('-');
-        return `<option value="${m}">${year}年${Number(mon)}月</option>`;
-      })
+  function monthOptionLabel(month) {
+    const [year, mon] = month.split('-');
+    return `${year}年${Number(mon)}月`;
+  }
+
+  /**
+   * The dropdown only lists the newest few months; `required` keeps a
+   * deep-linked month (e.g. ?month=2025-08) selectable without widening
+   * the list for everyone.
+   */
+  function fillMonthSelect(months, required) {
+    const visible = months.slice(-VISIBLE_MONTHS);
+    const extra = required && !visible.includes(required) ? [required] : [];
+    const options = Array.from(new Set(visible.concat(extra))).sort();
+
+    selectEl.innerHTML = options
+      .map(m => `<option value="${m}">${monthOptionLabel(m)}</option>`)
       .join('');
   }
 
@@ -324,8 +336,8 @@
         showState('沒有可用的月份資料。', 'error');
         return;
       }
-      fillMonthSelect(months);
       const initial = pickDefaultMonth(months);
+      fillMonthSelect(months, initial);
       selectEl.value = initial;
       selectEl.disabled = false;
       selectEl.addEventListener('change', () => {

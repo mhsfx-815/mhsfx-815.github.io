@@ -13,6 +13,8 @@
 
 三個版面共用 `assets/app.js`、`assets/styles.css`，只靠 `<body data-view>` 決定呈現方式。
 
+月份選單只顯示**最近三個月**，避免選單過長；較早的月份仍可直接開啟，例如 `index.html?month=2026-03`。
+
 ## 目錄
 
 ```
