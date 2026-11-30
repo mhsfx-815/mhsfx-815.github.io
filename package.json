@@ -7,6 +7,7 @@
     "test": "node tools/test.js",
     "check": "node tools/validate.js",
     "verify": "node tools/test.js && node tools/validate.js",
+    "e2e": "node tools/e2e-admin.js",
     "remind": "node tools/remind.js",
     "serve": "node tools/serve.js"
   }

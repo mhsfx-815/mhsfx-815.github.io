@@ -21,8 +21,9 @@ data/YYYY-MM.json        每月安排
 data/rotation.json       主禮神父輪值設定
 data/people.json         神父／讀經員名單與異體字對照
 assets/                  app.js（渲染）、styles.css、hymns.js（聖歌文字解析）、rotation.js
-tools/                   驗證、測試、本機預覽、資料遷移
+admin.html               編輯介面（不列入網站導覽，需 GitHub token 才能發佈）
 rosters/YYYY-MM.jpg      原始時間表照片存檔（人工核對用）
+tools/                   驗證、測試、端對端測試、本機預覽、資料遷移
 ```
 
 ## 資料格式（v2）
@@ -92,12 +93,33 @@ rosters/YYYY-MM.jpg      原始時間表照片存檔（人工核對用）
 
 `assets/hymns.js` 會解析成結構化資料；`進／奉／領／禮`（或 `進堂詠：` 等全稱）、全形數字、跨行歌名、`福：` 福音詠都可以處理。
 
+## 編輯介面（admin.html）
+
+<https://mhsfx-815.github.io/admin.html>
+
+- 不列入網站導覽，已加 `noindex`。
+- **完全人手輸入**：時間表照片只作核對及存檔用，不會自動辨識，也不會送到任何 AI 或第三方服務。
+- 發佈需要一組 fine-grained token（只授權本儲存庫 `Contents: Read and write`）。Token 只存在該分頁的 `sessionStorage`，關閉分頁即清除，不會寫入磁碟。
+- 沒有 token 仍可開啟、輸入及檢查資料，只是不能發佈。
+
+流程：
+
+1. 選擇現有月份，或以「新月份」新增（會自動產生該月所有主日）。
+2. 上載時間表照片作參考；發佈時會存為 `rosters/YYYY-MM.jpg`。
+3. 逐列輸入節日、讀經員、報告員；主禮神父**留空**即按輪值自動填入（灰字為預覽），直接輸入則以時間表為準。
+4. 貼上彌撒曲文字 → 解析 → 套用；亦可逐列按「聖歌」開啟編輯框。
+5. 「檢查」列出錯誤（不能發佈）與提醒；「變更」顯示與已發佈版本的差異。
+6. 發佈：資料檔、照片、月份清單會在同一個 commit 內寫入 `main`。
+
+在網址加上 `?mock=1` 可進入模擬模式：所有流程照常，但不會寫入 GitHub，方便練習或示範。
+
 ## 指令
 
 ```bash
 npm test         # 解析器與輪值單元測試
 npm run check    # 驗證 data/ 內所有月份檔案
 npm run verify   # 兩者一併執行（CI 亦同）
+npm run e2e      # admin.html 端對端測試（需要 Chrome／Edge，模擬模式）
 npm run serve    # 本機預覽 http://127.0.0.1:8080/
 npm run remind   # 檢查未來兩個月是否已排定
 ```

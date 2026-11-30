@@ -1,0 +1,4 @@
+.e2e-profile/
+node_modules/
+reminder-body.txt
+*.log
