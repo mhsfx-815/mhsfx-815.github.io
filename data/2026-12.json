@@ -13,7 +13,24 @@
       "priestSource": "rotation",
       "reader": "鄭光普",
       "prayer_reporter": "劉婉冰",
-      "hymns": null
+      "hymns": {
+        "entrance": {
+          "no": 177,
+          "title": "人類救主請速降臨"
+        },
+        "offertory": {
+          "no": 90,
+          "title": "仁慈的聖父"
+        },
+        "communion": {
+          "no": 98,
+          "title": "我們萬分不配"
+        },
+        "recessional": {
+          "no": 178,
+          "title": "醒吧 醒吧"
+        }
+      }
     },
     {
       "date": "2026-12-08",
@@ -25,7 +42,24 @@
       "priestSource": "rotation",
       "reader": "周詠恒",
       "prayer_reporter": "鍾麗娟",
-      "hymns": null
+      "hymns": {
+        "entrance": {
+          "no": 243,
+          "title": "無原罪讚"
+        },
+        "offertory": {
+          "no": 81,
+          "title": "上主萬有天主（一）"
+        },
+        "communion": {
+          "no": 94,
+          "title": "弟兄們，齊奉聖言"
+        },
+        "recessional": {
+          "no": 240,
+          "title": "吁,瑪利亞"
+        }
+      }
     },
     {
       "date": "2026-12-13",
@@ -37,7 +71,24 @@
       "priestSource": "rotation",
       "reader": "陳秀好",
       "prayer_reporter": "劉海豪",
-      "hymns": null
+      "hymns": {
+        "entrance": {
+          "no": 176,
+          "title": "來啊，至聖默西亞"
+        },
+        "offertory": {
+          "no": 82,
+          "title": "奉獻身心"
+        },
+        "communion": {
+          "no": 119,
+          "title": "義人向上主歡呼"
+        },
+        "recessional": {
+          "no": 181,
+          "title": "同聲歌唱齊歡呼"
+        }
+      }
     },
     {
       "date": "2026-12-20",
@@ -49,7 +100,24 @@
       "priestSource": "rotation",
       "reader": "廖芷珊",
       "prayer_reporter": "周美玲",
-      "hymns": null
+      "hymns": {
+        "entrance": {
+          "no": 177,
+          "title": "人類救主請速降臨"
+        },
+        "offertory": {
+          "no": 88,
+          "title": "至尊無對的天主"
+        },
+        "communion": {
+          "no": 101,
+          "title": "分享同一聖體"
+        },
+        "recessional": {
+          "no": 178,
+          "title": "醒吧，醒吧"
+        }
+      }
     },
     {
       "date": "2026-12-25",
@@ -61,7 +129,24 @@
       "priestSource": "rotation",
       "reader": "鍾麗娟",
       "prayer_reporter": "廖芷珊",
-      "hymns": null
+      "hymns": {
+        "entrance": {
+          "no": 187,
+          "title": "新生王"
+        },
+        "offertory": {
+          "no": 84,
+          "title": "敬獻給你"
+        },
+        "communion": {
+          "no": 185,
+          "title": "無數天使空際臨"
+        },
+        "recessional": {
+          "no": 191,
+          "title": "齊來欽崇"
+        }
+      }
     },
     {
       "date": "2026-12-27",
@@ -73,7 +158,24 @@
       "priestSource": "rotation",
       "reader": "劉海豪",
       "prayer_reporter": "陳秀好",
-      "hymns": null
+      "hymns": {
+        "entrance": {
+          "no": 182,
+          "title": "普天同慶"
+        },
+        "offertory": {
+          "no": 87,
+          "title": "請接受我們的禮品"
+        },
+        "communion": {
+          "no": 91,
+          "title": "我領主的體血時"
+        },
+        "recessional": {
+          "no": 293,
+          "title": "聖家歌"
+        }
+      }
     }
   ]
 }
